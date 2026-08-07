@@ -1,0 +1,25 @@
+<div class="pregnancy-calculator" method="post">
+    <div class="pc-head">
+        <h1>Pregnancy Calculator</h1>
+    </div>
+    
+    <div class="pc-body">
+        <div class="pc-form">
+            <label for="pc-input-date" class="pc-label">Last Period</label>
+            <input class="pc-input" id="pc-input-date" type="date" />
+            <button class="pc-button" id="pc-button" type="button">Calculate</button>
+        </div>
+    </div>
+
+    <div class="pc-results" id="pc-results"></div>
+</div>
+
+<script>
+document.getElementById('pc-button').addEventListener('click', pcButtonClicked);    
+
+function pcButtonClicked() {
+    var periodDate = document.getElementById('pc-input-date').value
+    console.log(periodDate)
+
+}
+</script>
