@@ -18,8 +18,17 @@
 document.getElementById('pc-button').addEventListener('click', pcButtonClicked);    
 
 function pcButtonClicked() {
-    var periodDate = document.getElementById('pc-input-date').value
-    console.log(periodDate)
+    var periodDate = document.getElementById('pc-input-date').value;
+    lmp = new Date(periodDate);
+    now = Date.now();
+    difference = now-lmp;
+    days  = Math.floor(difference / 86400000);
+    bornIn = (280 - days)
+
+    var results = document.getElementById("pc-results")
+    out = "Your baby will be born in " + bornIn + " dayAs"
+    console.log(out)
+    results.innerHTML = out
 
 }
 </script>
